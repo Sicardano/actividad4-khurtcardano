@@ -1,12 +1,67 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>selector-dinamico</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hora de Aventuras</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f0f0f0;
+    }
+
+    select {
+      padding: 10px;
+      margin: 20px;
+      font-size: 16px;
+    }
+
+    #tarjeta {
+      width: 300px;
+      margin: auto;
+      padding: 20px;
+      border: 5px solid gray;
+      border-radius: 15px;
+      background-color: white;
+    }
+
+    #imagen {
+      width: 100%;
+      height: 250px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Personajes de Hora de Aventuras</h1>
+
+<select id="selector">
+  <option value="" disabled selected>
+    Selecciona un personaje
+  </option>
+  <option value="1">Finn</option>
+  <option value="2">Jake</option>
+  <option value="3">BMO</option>
+  <option value="4">Marceline</option>
+  <option value="5">Princesa Chicle</option>
+  <option value="6">Simon</option>
+</select>
+
+<div id="tarjeta">
+  <img id="imagen" alt="" hidden>
+  <h2 id="nombre">Personaje</h2>
+  <p id="descripcion">
+    Selecciona un personaje para ver su información.
+  </p>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+
+</body>
 </html>
